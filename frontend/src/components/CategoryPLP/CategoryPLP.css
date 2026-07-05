@@ -1,0 +1,37 @@
+.page-title {
+  text-align: center;
+
+  margin: 30px 0;
+
+  font-size: 32px;
+}
+
+.plp-container {
+  display: flex;
+
+  gap: 30px;
+
+  padding: 30px;
+}
+
+.sidebar {
+  width: 250px;
+}
+
+.product-section {
+  flex: 1;
+}
+
+.products {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+@media (max-width: 480px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+}

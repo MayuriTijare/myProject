@@ -1,0 +1,27 @@
+.category-menu {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 25px;
+
+  padding: 20px;
+}
+
+.category-menu button {
+  padding: 12px 25px;
+
+  border: none;
+
+  background: #eee;
+
+  cursor: pointer;
+
+  border-radius: 20px;
+}
+
+.category-menu .active {
+  background: #222;
+
+  color: white;
+}

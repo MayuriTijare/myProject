@@ -1,0 +1,23 @@
+.hero {
+  height: 400px;
+
+  background-image: url("https://images.unsplash.com/photo-1445205170230-053b83016050");
+
+  background-size: cover;
+
+  display: flex;
+
+  align-items: center;
+
+  padding-left: 80px;
+
+  color: white;
+}
+
+.hero h1 {
+  font-size: 45px;
+}
+
+.hero button {
+  padding: 12px 25px;
+}

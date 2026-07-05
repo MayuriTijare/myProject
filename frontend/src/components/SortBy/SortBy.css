@@ -1,0 +1,23 @@
+.sort-box {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+}
+
+.sort-box label {
+  font-weight: 600;
+}
+
+.sort-box select {
+  padding: 8px 15px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+}

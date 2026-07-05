@@ -1,0 +1,37 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #111;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+}
+
+.actions input {
+  padding: 8px;
+}
+
+.actions button {
+  padding: 8px 20px;
+  cursor: pointer;
+}
